@@ -1,0 +1,1 @@
+![](rhiz-small.png)

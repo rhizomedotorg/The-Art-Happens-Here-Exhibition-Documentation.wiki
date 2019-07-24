@@ -1,0 +1,67 @@
+# Miao Ying, *Blind Spot*, 2007
+
+- [Curatorial Information](#curatorial-information)
+    - [Photos](#photos)
+    - [Wall Text](#wall-text)
+    - [Dimensions](#dimensions)
+    - [Audio](#audio)
+    - [Content Warning](#content-warning)
+- [Technical Setup](#technical-setup)
+    - [Diagram](#diagram)
+    - [Components](#components)
+    - [Software](#software)
+    - [External Resources](#external-resources)
+- [Maintenance](#maintenance)
+    - [Maintenance Procedures](#maintenance-procedures)
+    - [Possible Issues](#possible-issues)
+
+## Curatorial Information
+
+### Photos
+
+![](AHH12-01.jpeg)
+![](AHH12-02.jpeg)
+
+### Wall Text
+Miao Ying Blind Spot, 2007 Customized 1,829-page Chinese dictionary Courtesy the artist 
+
+Miao Ying’s Blind Spot is a 1,869- page Mandarin dictionary that has been manually annotated to mark two thousand search terms that were censored in China at the time of the work’s creation. To compile the list of terms, Miao took on the labor-intensive task of searching every word on google.cn. If the search returned results with “According to local laws, some search results are not showing” at the bottom of the page, Miao would erase the word with white tape. 
+
+Some of the words on Miao’s list are predictable terms related to politics or religion, while others are surprising, having been flagged temporarily for indiscernible reasons. Blind Spot is a meditation on the conditions of the Chinese internet, focusing particularly on the experience of the country’s heavy censorship. With its manual, time-intensive methods, moreover, the work comments on the human labor required of those who maintain the apparatus of regulatory state control—and of those subject to it. 
+
+
+
+### Dimensions
+Book Dimensions:
+closed: 6.1"x 8.6'' x 3"
+opened: 15.2" x 8.6" x 3"
+
+(per Aria's notes here: https://github.com/rhizomedotorg/NAA_Exhibition/issues/39)
+
+### Audio
+
+n/a
+
+### Content Warning
+
+n/a
+
+---
+
+## Technical Setup
+
+### Diagram
+
+### Components
+
+### Software
+
+### External Resources
+
+---
+
+## Maintenance
+
+### Maintenance Procedures
+
+### Possible Issues
