@@ -20,14 +20,14 @@
 | [AHH20](AHH20) | Brian Mackern                                    | *netart latino database*                                                            | 1999-2004      |
 | [AHH22](AHH22) | Siebren Versteeg                                 | *Daily Times (performer)*                                                           | 2012           |
 
-OPTIONAL WORKS
+## Optional works
 
 | id             | Artist                                           | Title                                                                               | Date           |
 | -------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------- | -------------- |
 | [AHH18](AHH18) | Cory Arcangel                                    | *Arcangel Surfware*                                                                 | 2013—ongoing   |
 | [AHH19](AHH19) | Cory Arcangel                                    | *So shines a good deed in a weary world (dunkindonuts.com)*                         | 2014           |
 
-NOT INCLUDED IN TOUR
+## Not included in tour
 
 | id             | Artist                                           | Title                                                                               | Date           |
 | -------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------- | -------------- |
