@@ -52,11 +52,21 @@ n/a
 
 ### Diagram
 
+N/A
+
 ### Components
+
+The book shipped with mylar sleeves which may be used to hold it open.
+
+Also included: vitrine and bonnet.
 
 ### Software
 
+N/A
+
 ### External Resources
+
+N/A
 
 ---
 
@@ -65,3 +75,5 @@ n/a
 ### Maintenance Procedures
 
 ### Possible Issues
+
+This work may not be shipping to Denver due to an acquisition. If this is the case, outgoing shipping will be covered by the buyer. 
