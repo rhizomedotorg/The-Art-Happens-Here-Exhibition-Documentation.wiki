@@ -77,3 +77,9 @@ N/A
 ### Possible Issues
 
 This work may not be shipping to Denver due to an acquisition. If this is the case, outgoing shipping will be covered by the buyer. 
+
+---
+
+## Condition Reports
+
+https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH12%20MIAO%20CONDITION%20REPORTS%20NEW%20MUSEUM%20OUTGOING%20MAY%202019.zip
