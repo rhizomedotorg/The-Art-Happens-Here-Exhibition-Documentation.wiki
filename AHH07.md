@@ -48,8 +48,10 @@ n/a
 
 ### Content Warning
 
-n/a<br />
+n/a
+
 See non-interactive warning above. 
+
 ---
 
 ## Technical Setup
@@ -60,15 +62,23 @@ The keyboard of the Minitel slides out. Dimensions given are the size of the min
 
 ### Components
 
+Minitel unit
+
 ### Software
 
+n/a
+
 ### External Resources
+
+n/a
 
 ---
 
 ## Maintenance
 
 ### Maintenance Procedures
+
+None
 
 ### Possible Issues
 
