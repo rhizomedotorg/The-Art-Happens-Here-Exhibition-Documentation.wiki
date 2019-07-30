@@ -14,6 +14,7 @@
 - [Maintenance](#maintenance)
     - [Maintenance Procedures](#maintenance-procedures)
     - [Possible Issues](#possible-issues)
+– [Condition Reports](#condition-reports)
 
 ## Curatorial Information
 
@@ -72,3 +73,11 @@ The keyboard of the Minitel slides out. Dimensions given are the size of the min
 ### Possible Issues
 
 Visitors will likely want to touch the unit. 
+Instructions not to touch are included with wall labels.
+Gallery staff should be alert to this possibility.
+
+---
+
+## Condition Reports
+
+[New Museum - Outgoing - May 2019](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH07%20KAC%20CONDITION%20REPORTS%20NEW%20MUSEUM%20OUTGOING%20MAY%202019.zip)
