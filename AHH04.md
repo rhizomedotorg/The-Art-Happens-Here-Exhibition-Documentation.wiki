@@ -45,15 +45,23 @@ N/A
 ---
 
 ## Technical Setup
-Shipment includes small shelf. This is an object fabricated by Rhizome from freely available files, it is not a unique artwork. 
+Shipment includes small shelf. 
+Note: This is an object fabricated by Rhizome from freely available files, it is not a unique artwork. 
 
 ### Diagram
 
 ### Components
 
+Shelf
+3d-printed resin sculpture
+
 ### Software
 
+N/A
+
 ### External Resources
+
+See: https://rhizome.org/editorial/2016/feb/16/morehshin-allahyari/
 
 ---
 
@@ -62,3 +70,9 @@ Shipment includes small shelf. This is an object fabricated by Rhizome from free
 ### Maintenance Procedures
 
 ### Possible Issues
+
+The sculpture may be knocked over – it can be adhered to the shelf using a removable adhesive if desired.
+Can be re-fabricated by the venue in case of emergency. 
+
+--- Condition Reports
+
