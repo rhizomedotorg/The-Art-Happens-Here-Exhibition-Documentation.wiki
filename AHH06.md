@@ -53,14 +53,21 @@ n/a
 
 ## Technical Setup
 
-Pedestal (included in bulk shipment) requires power at floor level. 
+Pedestal requires power at floor level. 
 Best in a dark space.
 
 ### Diagram
 
 ### Components
 
+Included with the shipment are:
+– the sculpture
+– pedestral & vitrine with integrated lighting, requiring power
+– preparators pins to secure the sculpture in place on the velvet surface. 
+
 ### Software
+
+N/A
 
 ### External Resources
 
@@ -71,6 +78,9 @@ Best in a dark space.
 ### Maintenance Procedures
 
 ### Possible Issues
+
+The sculpture may fall over
+The lighting or vitrine may have issues in shipment. Another display method may be agreed with artist in case of emergency.
 
 --- 
 
