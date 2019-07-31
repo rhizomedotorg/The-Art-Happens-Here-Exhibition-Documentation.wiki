@@ -67,11 +67,19 @@ Alternatively, the venue can choose to modify the file on site.
 
 ### Diagram
 
+N/a
+
 ### Components
+
+Digital file for production as vinyl wall graphic.
 
 ### Software
 
+N/a
+
 ### External Resources
+
+N/a
 
 ---
 
@@ -79,4 +87,8 @@ Alternatively, the venue can choose to modify the file on site.
 
 ### Maintenance Procedures
 
+None
+
 ### Possible Issues
+
+Vinyl production to be done at venues cost. 
