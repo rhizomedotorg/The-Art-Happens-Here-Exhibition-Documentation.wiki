@@ -47,6 +47,8 @@ Rather loud audio
 
 The computer needs to be plugged into a 1000W 220V circuit. For US venues, a 1000W 220V transformer will be needed. We found that a 500W transformer will not always work.
 
+Find the file “busking.txt” and opened it manually. It should open on startup but sometimes doesn't. Then hit ctrl space from the recorder application and it’s running
+
 ### Diagram
 
 ### Components
