@@ -80,6 +80,9 @@ This diagram shows how the cables run from the outside of the cart to the inside
 
 ![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/overhead.jpg?raw=true)
 
+Side view:
+https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH03%20cart%20side%20view%20schematic.jpg?raw=true
+
 - Devices to be powered:
   - router : 2 prong wall wart
   - NUC computer : 3 prong
