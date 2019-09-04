@@ -81,7 +81,7 @@ This diagram shows how the cables run from the outside of the cart to the inside
 ![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/overhead.jpg?raw=true)
 
 Side view:
-https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH03%20cart%20side%20view%20schematic.jpg?raw=true
+![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH03%20cart%20side%20view%20schematic.jpg?raw=true)
 
 - Devices to be powered:
   - router : 2 prong wall wart
@@ -91,8 +91,6 @@ https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/b
 
 - Device Specs:
   - Leaderboard Screen should be 23" or so; it should match the screen used for AHH02 Cheang. It should have HDMI input. 
-
-
 
 ### Components
 - Overview of elements that run Trust machine
@@ -109,8 +107,8 @@ https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/b
 ## Maintenance
 - Venues may decide to plant, harvest, and distribute garlic. 
 - Rhizome is planning a crop of garlic to be harvested in summer 2020. Distribution plans are not yet decided, but players of the game will be able to cash in their virtual garlic for real garlic as a part of a public performance in 2020. 
-- DB should be cleaned after each garlic distribution.
+- Database should be cleaned after each garlic distribution.
 
 ### Possible Issues
 - System (router + machine) should boot into game on its own
--
+- 
