@@ -56,9 +56,27 @@ The website has a basic word filter on it, but it is possible for users to input
 ---
 
 ## Technical Setup
-- Screen (approx 23", HDMI) to be provided by venue. Matching screen used in 
+
+- Screen (approx 23", HDMI) to be provided by venue. Ideally this should match the screen used in AHH02. 
+
+- Leaderboard screen is bolted to side of cart with two bolts (VESA Bolts / washers, provided by venue). Attach screen to the left side of the cart, facing outwards. Thread the bolts through the two metal L-brackets on the Left side of the truck and through the plexi panel to attach to the screen. Use washers as needed.
+
+- The power & HDMI cable should be threaded straight down and hidden along the chassis of the cart. You may need angled connectors as the screen will be flush against the plexi panel.
+
+- The power cable should be plugged into plug strip hidden at base of cart
+
+- The NUC should be situated in the bed of the garlic cart. 
+
+- The HDMI cable should be threaded into the bed of the cart at the seam between the side panel and the panel behind the driver. Connect HDMI cable to NUC.
+
+- Connect NUC power along the same path to plug into plug strip. 
+
+
+
+
 
 ### Diagram
+
 - Devices to be powered:
   - router : 2 prong wall wart
   - computer : 3 prong
@@ -70,7 +88,7 @@ The website has a basic word filter on it, but it is possible for users to input
   - Leaderboard Screen Specs
 
 - Physical Reassembly
-  - Leaderboard screen is bolted to side of cart – details / tools needed?
+
 
 ### Components
 - Overview of elements that run Trust machine
