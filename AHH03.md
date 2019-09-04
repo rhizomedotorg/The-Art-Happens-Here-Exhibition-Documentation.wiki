@@ -55,6 +55,9 @@ The website has a basic word filter on it, but it is possible for users to input
 
 ### Crating
 
+NUC and wifi router should be packed in original boxes, then soft-packed and placed in a provided crate. 
+Peripheral cables can be packed in provided soft cases and placed in a provided crate.
+
 ---
 
 ## Technical Setup
