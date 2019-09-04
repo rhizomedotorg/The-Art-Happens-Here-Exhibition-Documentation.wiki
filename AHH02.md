@@ -53,7 +53,7 @@ N/a
 ## Technical Setup
 
 Some assembly required:
-- Panels must be attached to cargo bed using supplied bolts. 
+
 - Approx 23" Screen with built-in audio (supplied by venue) must be mounted to cargo bed frame using VESA screws. Must match screen used for [AHH03](https://github.com/rhizomedotorg/The-Art-Happens-Here--Exhibition-Documentation/wiki/AHH03/). 
 – Garlic most likely will need to be supplied by venue - 100 lbs. 
 
