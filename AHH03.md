@@ -40,6 +40,8 @@ Please join the Wi-Fi network GARLIC TRUST from your own device to play _Garlic 
 
 ### Dimensions
 
+Variable. 
+
 ### Audio
 N/A
 
@@ -73,9 +75,9 @@ The website has a basic word filter on it, but it is possible for users to input
 
 
 
-
-
 ### Diagram
+
+![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/overhead.jpg?raw=true)
 
 - Devices to be powered:
   - router : 2 prong wall wart
