@@ -54,7 +54,7 @@ N/a
 
 Some assembly required:
 
-- Approx 23" Screen with built-in audio (supplied by venue) must be mounted to cargo bed frame using VESA screws. Must match screen used for [AHH03](https://github.com/rhizomedotorg/The-Art-Happens-Here--Exhibition-Documentation/wiki/AHH03/). 
+- Approx 23" screen with built-in audio (supplied by venue) must be mounted to cargo bed frame using VESA screws. Must match screen used for [AHH03](https://github.com/rhizomedotorg/The-Art-Happens-Here--Exhibition-Documentation/wiki/AHH03/). 
 – Garlic most likely will need to be supplied by venue - 100 lbs. 
 
 ### Diagram
