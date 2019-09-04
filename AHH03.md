@@ -79,15 +79,12 @@ The website has a basic word filter on it, but it is possible for users to input
 
 - Devices to be powered:
   - router : 2 prong wall wart
-  - computer : 3 prong
-  - screen : 2 prong
-  - other: video player and screen for video piece in cart (What is playing the video in the cart? Is it a DVD player? What are its power and cable requirements? Do we have a backup of the footage? If so, where/what kind of storage?)
-  - Note: Is tough to fit all on 1 power strip
+  - NUC computer : 3 prong
+  - screen : provided by venue
+  - Note: It is tough to fit all on 1 power strip
 
 - Device Specs:
-  - Leaderboard Screen Specs
-
-- Physical Reassembly
+  - Leaderboard Screen should be 23" or so; it should match the screen used for AHH02 Cheang. It should have HDMI input. 
 
 
 ### Components
