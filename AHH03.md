@@ -69,13 +69,14 @@ The website has a basic word filter on it, but it is possible for users to input
 
 - The NUC should be situated in the bed of the garlic cart. 
 
-- The HDMI cable should be threaded into the bed of the cart at the seam between the side panel and the panel behind the driver. Connect HDMI cable to NUC.
+- The HDMI cable should be threaded into the bed of the cart at the seam between the side panel and the panel behind the driver. Connect HDMI cable to NUC. See diagram below.
 
 - Connect NUC power along the same path to plug into plug strip. 
 
 
-
 ### Diagram
+
+This diagram shows how the cables run from the outside of the cart to the inside through the seam between the side panel and cockpit panel:
 
 ![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/overhead.jpg?raw=true)
 
