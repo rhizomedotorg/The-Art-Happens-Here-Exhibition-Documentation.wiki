@@ -87,6 +87,7 @@ The website has a basic word filter on it, but it is possible for users to input
   - Leaderboard Screen should be 23" or so; it should match the screen used for AHH02 Cheang. It should have HDMI input. 
 
 
+
 ### Components
 - Overview of elements that run Trust machine
 
