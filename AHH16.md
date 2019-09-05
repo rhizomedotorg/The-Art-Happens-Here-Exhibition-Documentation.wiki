@@ -50,6 +50,7 @@ n/a
 
 ### Diagram
 
+
 ### Components
 
 ### Software
@@ -63,3 +64,7 @@ n/a
 ### Maintenance Procedures
 
 ### Possible Issues
+
+Sync unit wiring is somewhat overcomplicated. See this diagram in case rewiring needs to be attempted. Note: check connections with a continuity meter before undoing existing solders. 
+
+![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH16%20Lialina%20Slide%20sync%20wiring%20diagram.jpg?raw=true)
