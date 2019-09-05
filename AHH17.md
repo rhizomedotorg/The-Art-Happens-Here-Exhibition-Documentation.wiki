@@ -47,15 +47,37 @@ N/A
 
 ## Technical Setup
 
+
 ### Diagram
 
 ### Components
 
+USB AC Plug 
+
+- 2x Brightsign media players
+- 2x SD card for Brightsign media player
+- 2x AC adaptor for Brightsign media player
+
+- 2x Pepper's Ghost box 1 containing 12"x21"x1/8" glass
+
+- 2x HDMI-VGA adaptor
+- 2x VGA cables
+- 2x adaptor power cables
+- 1x adaptor power plug
+
+- 2x flatscreen (sized to fit inside Pepper's Ghost)
+- 2x Flatscreen AC power cables
+
+- Pepper's Ghost box 2 containing 12"x21"x1/8" glass
+
 ### Software
+
+N/A
 
 ### External Resources
 
 - Potted plants – recommend 18" tall Snake plants, white minimal planter. 
+- Pre amp / speakers
 
 ---
 
