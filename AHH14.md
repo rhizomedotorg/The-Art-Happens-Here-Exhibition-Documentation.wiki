@@ -22,7 +22,12 @@
 ![](AHH14-01.jpeg)
 
 ### Wall Text
-Wolfgang Staehle Untitled, 2001 Two-channel digital projection Courtesy the artist and Postmasters Gallery 
+
+Wolfgang Staehle, _Untitled_, 2001<br />
+Two-channel digital projection<br />
+Courtesy the artist and Postmasters Gallery 
+
+Note: this work contains imagery of the World Trade Center attacks of September 11, 2001. It may be upsetting to some viewers. 
 
 This work by Wolfgang Staehle is one of three webcasts that composed his solo exhibition at Postmasters Gallery in September 2001. Each work featured a single site—the television tower in former East Berlin, the Comburg Benedictine monastery in Germany, and a panorama of the Lower Manhattan skyline—with a stationary webcam transmitting an image to the gallery in New York. 
 
@@ -33,11 +38,15 @@ In this version of the work, three days of archived images are shown on a loop, 
 
 ### Dimensions
 
+Variable
+
 ### Audio
 
 n/a
 
 ### Content Warning
+
+See wall text. 
 
 ---
 
