@@ -49,13 +49,26 @@ n/a
 
 ## Technical Setup
 
+Aleks has shared a stacking video: https://vimeo.com/47592257
+
+Best results for the stacking may require making a simple 90 degree angle guide for alignment of the stack
+A hard cover book is also useful.
+
 ### Diagram
 
 ### Components
 
+Paper stack
+
+For maintenance purposes, inkjet printer. https://www.amazon.com/gp/product/B01N2RB71T/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1
+
 ### Software
 
+N/A
+
 ### External Resources
+
+Here is the PDF: https://www.dropbox.com/s/s8uib6zk1sy9ka3/Grobari-letter.pdf?dl=0
 
 ---
 
@@ -64,3 +77,6 @@ n/a
 ### Maintenance Procedures
 
 ### Possible Issues
+
+In case pages are stolen or destroyed, reprints can be made. Reprints need to be printed on an inkjet printer. One is provided. 100g inkjet paper must be used for reprinting. (normal office paper is 80g).
+ 
