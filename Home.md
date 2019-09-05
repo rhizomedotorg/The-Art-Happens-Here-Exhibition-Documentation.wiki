@@ -6,6 +6,8 @@
 - Shipping checklist
 - Startup Procedures
 
+### Artworks and Specs
+
 | id             | Artist                                           | Title                                                                               | Date           |
 | -------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------- | -------------- |
 | [AHH01](AHH01) | MTAA                                             | *Simple Net Art Diagram*                                                            | ca. 1997       |
