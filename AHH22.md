@@ -25,37 +25,51 @@
 
 ### Wall Text
 
-_Daily Times (Performer)_<br>
-2012<br>
-Custom software, digital image<br>
+Siebren Versteeg,_Daily Times (Performer)_, 2012<br>
+Custom software, digital image<br />
+Courtesy the artist <br />
 
-Siebren Versteeg’s _Daily Times (Performer)_ is one work in a series of an algorithmically generated compositions based on the _New York Times_’ front page. Each morning, in tandem with NYTimes.com’s daily update, a scan of the print edition of the day’s newspaper is automatically downloaded and displayed on a free standing flatscreen. Versteeg’s software begins to render a painterly abstraction on top of the scan, stroke by stroke, continuously developing until the next day’s edition is ready.
+Siebren Versteeg’s _Daily Times (Performer)_ is one work in a series of an algorithmically generated compositions based on the _New York Times_’ front page. Each morning, in tandem with NYTimes.com’s daily update, a scan of the print edition of the day’s front page is automatically downloaded and displayed on a free standing flatscreen. Versteeg’s software begins to render a painterly abstraction on top of the scan, stroke by stroke, continuously developing until the next day’s edition is ready.
 
 By reducing front-page news to purely aesthetic information and offering painterly gestures in response, _Daily Times (Performer)_ misreads the news by design, pointing to the inherent malleability of online information and its openness to multiple interpretations.
 
 ### Dimensions
 
+Computer:
+Screen:
+
 ### Audio
+
+N/A
 
 ### Content Warning
 
+N/A
 ---
 
 ## Technical Setup
 
 Shipped with Windows computer & large flatscreen. 
 
-Check the orientation of the image on the flatscreen before setting flatscreen against the wall
+Check the orientation of the image on the flatscreen before setting flatscreen against the wall. The flatscreen should not be wall mounted, it should be leaned at an angle. 
 
 
 ### Diagram
 
 ### Components
 
+Windows computer
+Flatscreen
+Power cable
+Cable (Mini Displayport to HDMI TK)
+
 ### Software
+
+Custom software written and maintained by the artist. 
 
 ### External Resources
 
+Internet access (relies on NYTimes access, as configured by the artist). 
 ---
 
 ## Maintenance
@@ -68,7 +82,8 @@ note fetchTimes.txt — first line of text file determines the time each day th
 
 front page with the text is very low resolution (as provided by NYTimes.com). The brush strokes over it are a much higher resolution.
 
-
 ### Maintenance Procedures
 
 ### Possible Issues
+
+This work relies on an external service that may change. We are working to create a video backup in case of downtime. 
