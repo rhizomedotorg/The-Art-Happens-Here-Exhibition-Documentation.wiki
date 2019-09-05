@@ -46,10 +46,30 @@ N/A
 
 ## Technical Setup
 
-The computer needs to be plugged into a 1000W 220V circuit. For US venues, a 1000W 220V transformer will be needed. We found that a 500W transformer will not always work.
+The computer needs to be plugged into a 1000W 220V circuit. For US venues, a 1000W 220V transformer will be needed. We found that a 500W transformer will not always work. It's possible that 800W would be sufficient.
 
-Find the file “busking.txt” and opened it manually. It should open on startup but sometimes doesn't. 
-Then hit ctrl space from the recorder application and it’s running
+It seems that the computer will not reliably work when a PS/2 mouse is used. It is necessary to use keyboard shortcuts to navigate through the computer and open applications and files. These include:
+
+Arrow keys
+Should allow you to move among icons in a finder window
+
+Alt
+Toggle between an application and its menu
+
+Enter
+Opens a highlighted menu or application
+
+Ctrl + Tab	
+Cycle through open windows
+
+Alt + F4
+Close window
+
+More: https://defkey.com/windows-3-1-shortcuts
+
+When the computer starts, it is intended to open an application that moves a virtual mouse to start each song in sequence. By moving this virtual mouse, the application also disrupts the Screensaver. So when things work properly, you should see a song start up, you should hear it playing (singing), and after a few moments, the screensaver should start (Give some change to poor computer).
+
+In reality, the virtual mouse program usually needs to be started manually. Find the file "busking.txt" in the and open it. Switch to the recorder application and hit Ctrl + Space. 
 
 ### Diagram
 
