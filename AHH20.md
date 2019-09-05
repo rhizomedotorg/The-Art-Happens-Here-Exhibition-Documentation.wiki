@@ -82,6 +82,7 @@ The computer triggers a printout of the piece ever hour, on the hour. This can b
 
 - 2× power outlet
 - Dot matrix printer paper, continuous, 9.5"×11" US Letter format; [example product](https://www.amazon.com/Matrix-Printer-Paper-Continuous-Printout/dp/B00JJ40IHI/ref=sr_1_10?keywords=dot+matrix+computer+paper&qid=1550599781&s=gateway&sr=8-10)
+- Dot Matrix printer ribbons
 
 ---
 
