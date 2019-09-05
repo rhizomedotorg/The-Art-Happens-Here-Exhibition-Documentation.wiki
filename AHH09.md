@@ -1,5 +1,3 @@
-# Alexei Shulgin, *386 DX*,	ca. 1998
-
 - [Curatorial Information](#curatorial-information)
     - [Photos](#photos)
     - [Wall Text](#wall-text)
@@ -24,7 +22,10 @@
 ![](AHH09-06.jpeg)
 
 
-### Wall Text<br />1990s consumer computer, custom software, umbrella, and pallet.<br />Courtesy the artist 
+### Wall Text<br />
+<br />
+# Alexei Shulgin, *386 DX*,	ca. 1998<br />
+1990s consumer computer, custom software, umbrella, and pallet.<br />Courtesy the artist 
 <br />
 _386 DX_, hailed as “the world’s first cyberpunk band,” is fronted by a dingy singing PC equipped with Windows 3.1 and an ancient Creative Sound Blaster 16 sound card. Its performances—it only plays covers, ranging from “California Dreamin’” by the Mamas and the Papas to Nirvana’s “Smells Like Teen Spirit”—are sometimes accompanied by colorful digital graphics reminiscent of early 1990s screensavers. In _386 DX_’s fifteen-year existence, the band played at clubs in Moscow and Tokyo, at the Musée d’Art Moderne de la Ville de Paris, at the US-Mexico border, and on a street corner in Malmö, Sweden. <br />
 <br />
