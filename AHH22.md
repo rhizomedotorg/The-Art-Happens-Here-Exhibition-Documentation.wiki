@@ -25,7 +25,7 @@
 
 ### Wall Text
 
-Siebren Versteeg,_Daily Times (Performer)_, 2012<br>
+Siebren Versteeg, _Daily Times (Performer)_, 2012<br>
 Custom software, digital image<br />
 Courtesy the artist <br />
 
