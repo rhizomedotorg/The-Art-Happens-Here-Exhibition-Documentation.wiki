@@ -74,9 +74,9 @@ Some assembly required:
 
 ### External Resources
 
-Garlic
-Screen (Matching that used in AHH03; needs built-in sound, ideally HDMI input)
-Cable to connect DullTech Media player with screen
+- Garlic
+- Screen (Matching that used in AHH03; needs built-in sound, ideally HDMI input)
+- Cable to connect DullTech Media player with screen
 ---
 
 ## Maintenance
