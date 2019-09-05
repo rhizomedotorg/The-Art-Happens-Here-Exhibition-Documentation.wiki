@@ -37,7 +37,12 @@ Restored for this exhibition by Rhizome’s digital preservation team, _skinonsk
 
 ### Dimensions
 
-Variable
+Packaged dimensions:
+NUC w AC adaptor	1.5hx4.5x4.5
+Monitor stand	9"w x 9"d x 4"h
+Computer speaker 1	10.5"h x 6"d x 4.5"w x
+Computer speaker 2	10.5"h x 6"d x 4.5"w x
+CRT + accessories in box	19 x 19 x 19 ish
 
 ### Audio
 
