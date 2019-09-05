@@ -40,6 +40,11 @@ Restored for this exhibition by Rhizome’s preservation team, _StarryNight_ rel
 
 ### Dimensions
 
+Packaged dims:
+NUC w AC Adaptor 1.5hx4.5x4.5
+monitor stand 9"x9"x4"
+CRT + accessories in box 19 x 19 x 19 
+
 ### Audio
 
 n/a
