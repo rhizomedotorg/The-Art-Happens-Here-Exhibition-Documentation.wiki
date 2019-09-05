@@ -29,7 +29,7 @@ Alexei Shulgin, _386 DX_, ca. 1998<br />
 <br /><br />
 _386 DX_, hailed as “the world’s first cyberpunk band,” is fronted by a dingy singing PC equipped with Windows 3.1 and an ancient Creative Sound Blaster 16 sound card. Its performances—it only plays covers, ranging from “California Dreamin’” to “Smells Like Teen Spirit”—are sometimes accompanied by colorful digital graphics reminiscent of early 1990s screensavers. In _386 DX_’s fifteen-year existence, the band played at clubs in Moscow and Tokyo, at the Musée d’Art Moderne de la Ville de Paris, at the US-Mexico border, and on a street corner in Malmö, Sweden. <br />
 <br />
-In the liner notes of the 2001 album _The Best of 386 DX_, Shulgin is identified as the band’s “operator,” making the computer its de facto front person. The musical source files used by the PC are all copied from the web, but when played back through the slow and error-prone system of 386 DX, each song is rendered uniquely. Although executed with silliness, the conceit of a band in the form of an outdated computer raises issues of ownership and authorship in digital production. 
+In the liner notes of the 2001 album _The Best of 386 DX_, Shulgin is identified as the band’s “operator,” making the computer its de facto front person. The musical source files used by the PC are all copied from the web, but when played back through the slow and error-prone system of _386 DX_, each song is rendered uniquely. Although executed with silliness, the conceit of a band in the form of an outdated computer raises issues of ownership and authorship in digital production. 
 
 ### Dimensions
 
@@ -71,14 +71,18 @@ When the computer starts, it is intended to open an application that moves a vir
 
 In reality, the virtual mouse program usually needs to be started manually. Find the file "busking.txt" in the and open it. Switch to the recorder application and hit Ctrl + Space. 
 
-A mini audio cable 
+The computer has two speaker outputs on the back. The correct one is not the default line out, but the audio card output. This audio should go to a pre-amp as the speakers provided are not powered. However, they have the right 'look' so it's best not to replace with newer computer speakers. 
 
 ### Diagram
 
+![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH09%20386DX%20diagram.jpg?raw=true)
+
 ### Components
-computer,
-monitor,
-speakers
+- computer
+- monitor
+- PS2 keyboard
+- speakers
+- umbrella
 
 ### Software
 
@@ -100,3 +104,5 @@ Supplied by venue:
 ### Maintenance Procedures
 
 ### Possible Issues
+
+A likely issue with this work is that the ribbons inside the computer may become disconnected during shipping, and will need to be reconnected by someone with a basic knowledge of hardware maintenance. 
