@@ -36,7 +36,7 @@ Some of the words on Miao’s list are predictable terms related to politics or 
 
 ### Dimensions
 Book Dimensions:
-closed: 6.1"x 8.6'' x 3"
+closed: 6.1"x 8.6'' x 3"<br />
 opened: 15.2" x 8.6" x 3"
 
 
