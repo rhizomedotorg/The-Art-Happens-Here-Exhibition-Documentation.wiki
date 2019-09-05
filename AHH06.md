@@ -79,8 +79,9 @@ N/A
 
 ### Possible Issues
 
-The sculpture may fall over
-The lighting or vitrine may have issues in shipment. Another display method may be agreed with artist in case of emergency.
+- The sculpture may fall over
+- The lighting or vitrine may have issues in shipment. 
+- Another display method may be agreed with artist in case of emergency.
 
 --- 
 
