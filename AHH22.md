@@ -35,8 +35,8 @@ By reducing front-page news to purely aesthetic information and offering painter
 
 ### Dimensions
 
-Computer:
-Screen:
+Computer: <br />
+Screen: <br />
 
 ### Audio
 
