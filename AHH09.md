@@ -22,8 +22,8 @@
 ![](AHH09-06.jpeg)
 
 
-### Wall Text<br />
-<br />
+### Wall Text
+
 # Alexei Shulgin, *386 DX*,	ca. 1998<br />
 1990s consumer computer, custom software, umbrella, and pallet.<br />Courtesy the artist 
 <br />
