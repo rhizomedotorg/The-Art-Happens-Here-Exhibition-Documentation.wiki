@@ -67,10 +67,16 @@ Some assembly required:
 - charger
 - keys
 
+- DullTech Media Player
+- USB drive with media
+
 ### Software
 
 ### External Resources
 
+Garlic
+Screen (Matching that used in AHH03; needs built-in sound, ideally HDMI input)
+Cable to connect DullTech Media player with screen
 ---
 
 ## Maintenance
