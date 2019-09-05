@@ -24,17 +24,22 @@
 ![](AHH20-03.jpeg)
 
 ### Wall Text
-Brian Mackern netart latino database, 1999– 2004 Text file, printed hourly on dot matrix printer Courtesy the artist 
+Brian Mackern, _netart latino database_, 1999–2004<br />Text file, printed hourly on dot matrix printer<br />Courtesy the artist 
 
-Created by Uruguayan artist Brian Mackern, netart latino database is a hand-coded, text-only website containing hundreds of links to works by Latin American artists as well as related online discussions and criticism. An archive as well as an artwork, it is described in the introduction to an eponymous 2010 book as “springing from one person’s unprecedented decision to create such a compilation without the help of anything other than his computer and perseverance.” 
+Created by Uruguayan artist Brian Mackern, _netart latino database_ is a hand-coded, text-only website containing hundreds of links to works by Latin American artists as well as related online discussions and criticism. An archive as well as an artwork, it is described in the introduction to an eponymous 2010 book as “springing from one person’s unprecedented decision to create such a compilation without the help of anything other than his computer and perseverance.” 
 
-Visitors to the site are greeted with a version of América Invertida, Joaquín Torres García’s 1943 drawing of an upside-down South America, rendered by Mackern in ASCII art, the lo-fi practice in which images are created using text characters. It serves as a site map, with each country labeled with its domain name—.mx for Mexico, .ve for Venezuela—and each domain name linking to lists of works identified with that country.
+Visitors to the website are greeted with a version of _América Invertida_, Joaquín Torres García’s 1943 drawing of an upside-down South America, rendered by Mackern in ASCII art, the lo-fi practice in which images are created using text characters. It serves as a site map, with each country labeled with its domain name—.mx for Mexico, .ve for Venezuela—and each domain name linking to lists of works identified with that country.
  
-Mackern ceased actively updating the website in 2005 and, over time, the page has become a monument to the vulnerability of the field it documents. Although Mackern and others have been actively involved in restoring some lost works from the database, many of the catalogued sites are missing or no longer function. Here, the database is presented as a list of these links, printed throughout the exhibition for visitors to take home. They serve as a memorial to the artists Mackern documented and a means of sharing their work with new audiences. 
-Help yourself to a copy of netart latino database, printed periodically throughout the day. Full printouts are also available for sale in the New Museum Store. 
+Mackern ceased actively updating the website in 2005 and, over time, the page has become a monument to the vulnerability of the field it documents. Although Mackern and others have been actively involved in restoring some lost works from the database, many of the catalogued sites are missing or no longer function. Here, the database is presented as a list of these links, printed throughout the exhibition for visitors to take home. They serve as a memorial to the artists Mackern documented and a means of sharing their work with new audiences.
+
+Help yourself to a copy of _netart latino database_, printed periodically throughout the day. 
 
 
 ### Dimensions
+
+NUC	1.5hx4.5x4.5
+Printer	13.5x15.5x6
+2x Shelves 
 
 ### Audio
 
