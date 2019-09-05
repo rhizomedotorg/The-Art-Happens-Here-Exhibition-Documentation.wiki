@@ -1,5 +1,11 @@
 # The Art Happens Here—Exhibition Documentation
 
+### General Info
+
+- [Press materials](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH-Press-Materials)
+- Shipping checklist
+- Startup Procedures
+
 | id             | Artist                                           | Title                                                                               | Date           |
 | -------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------- | -------------- |
 | [AHH01](AHH01) | MTAA                                             | *Simple Net Art Diagram*                                                            | ca. 1997       |
