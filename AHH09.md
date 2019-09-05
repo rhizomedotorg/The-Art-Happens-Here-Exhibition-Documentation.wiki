@@ -71,6 +71,8 @@ When the computer starts, it is intended to open an application that moves a vir
 
 In reality, the virtual mouse program usually needs to be started manually. Find the file "busking.txt" in the and open it. Switch to the recorder application and hit Ctrl + Space. 
 
+A mini audio cable 
+
 ### Diagram
 
 ### Components
@@ -83,6 +85,13 @@ speakers
 uses custom software by the artist. 
 
 ### External Resources
+
+Supplied by venue:
+- wooden shipping pallet, approx 40x48
+- Plug strip
+- pre-amp and short length of speaker wire
+- 1000W 220V - 110V transformer 
+- audio cable to connect speaker output of computer (Mini connection) to mic-level input of pre-amp
 
 ---
 
