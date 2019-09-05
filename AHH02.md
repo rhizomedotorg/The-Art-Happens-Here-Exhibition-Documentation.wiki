@@ -72,6 +72,8 @@ Some assembly required:
 
 ### Software
 
+- N/A
+
 ### External Resources
 
 - Garlic
