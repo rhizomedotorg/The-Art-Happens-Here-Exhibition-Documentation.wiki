@@ -37,6 +37,8 @@ Restored for this exhibition by Rhizome’s digital preservation team, _skinonsk
 
 ### Dimensions
 
+Variable
+
 ### Audio
 
 The piece uses small desktop loudspeakers placed left and right of the monitor. The piece generates sound while it is being interacted with.
