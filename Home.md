@@ -5,6 +5,7 @@
 - [Press materials](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH-Press-Materials)
 - Shipping checklist
 - Startup Procedures
+- Condition Reporting
 
 ### Artworks and Specs
 
