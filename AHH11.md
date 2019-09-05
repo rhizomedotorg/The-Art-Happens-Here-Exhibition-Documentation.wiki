@@ -38,11 +38,15 @@ _Lungs_ is an example of software art, which focuses on code as material, but it
 
 ### Dimensions
 
-Raspberry Pi + microSD	7.5'' (L) x 4" (W) x1.6" (H)
-CRT + accessories in box 19 x 19 x 19 ish
-Desk 41.75x19.75dx30h
+- Raspberry Pi + microSD 7.5'' (L) x 4" (W) x1.6" (H)
+
+- CRT + accessories in box 19 x 19 x 19 approx
+
+- Desk 41.75x19.75dx30h
 
 ### Audio
+
+
 
 ### Content Warning
 
@@ -54,9 +58,20 @@ Desk 41.75x19.75dx30h
 
 ### Components
 
+- MicroSD card
+- Raspberry Pi computer with micro USB power adaptor
+- CRT Monitor
+- HDMI-VGA Adaptor
+
 ### Software
 
+The work relies on software written by YoHa. It is installed on a microSD card inserted in Raspberry Pi computer.
+
 ### External Resources
+
+- Pre-amp
+- Speaker wire
+- Plug strip
 
 ---
 
