@@ -35,6 +35,10 @@ The duo was interested in creating a work exploring the history of American inve
 
 ### Dimensions
 
+Raspberry Pi + microSD	7.5'' (L) x 4" (W) x1.6" (H)
+CRT + accessories in box 19 x 19 x 19 ish
+Desk 41.75x19.75dx30h
+
 ### Audio
 
 ### Content Warning
