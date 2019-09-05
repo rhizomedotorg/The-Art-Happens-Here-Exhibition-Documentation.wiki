@@ -48,14 +48,29 @@ n/a
 
 ## Technical Setup
 
+Image size needs to be minimum 3.5' apart with a comfortable margin between. 
+Cabling and slide synch unit should be hidden inside pedestal.
+Cable needs to run from sync unit to each projector using the soldered, integrated splitter. 
+
+
 ### Diagram
 
+![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH16%20Lialina%20setup.jpg?raw=true)
 
 ### Components
 
+Slide projectors x 2
+Slide carousels x 2 with slides
+Spare slides
+Slide synch unit with soldered splitter
+
 ### Software
 
+N/a
+
 ### External Resources
+
+Two matching pedestals, ideally about 4' tall, painted to match wall color
 
 ---
 
