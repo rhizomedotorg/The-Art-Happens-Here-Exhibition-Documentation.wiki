@@ -3,6 +3,7 @@
 ### General Info
 
 - [Press materials](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH-Press-Materials)
+- Equipment Rider
 - Shipping checklist
 - Startup Procedures
 - Condition Reporting
