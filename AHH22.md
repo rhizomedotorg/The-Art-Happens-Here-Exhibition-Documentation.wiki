@@ -70,6 +70,7 @@ Custom software written and maintained by the artist.
 ### External Resources
 
 Internet access (relies on NYTimes access, as configured by the artist). 
+
 ---
 
 ## Maintenance
