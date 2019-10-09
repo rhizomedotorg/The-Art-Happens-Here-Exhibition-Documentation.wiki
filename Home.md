@@ -6,7 +6,7 @@
 - [Venue rider](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/Venue-Rider)
 - Shipping checklist
 - Startup Procedures
-- Condition Reporting
+
 
 ### Artworks and Specs
 
