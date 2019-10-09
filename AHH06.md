@@ -85,6 +85,3 @@ N/A
 
 --- 
 
-## Condition Reports
-
-[New Museum - Outgoing - May 2019](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH06%20ALLAHYARI%20CONDITION%20REPORTS%20NEW%20MUSEUM%20OUTGOING%20MAY%202019.zip)
