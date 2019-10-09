@@ -14,7 +14,7 @@
 - [Maintenance](#maintenance)
     - [Maintenance Procedures](#maintenance-procedures)
     - [Possible Issues](#possible-issues)
-- [Condition Reports](#condition-reports)
+
 ## Curatorial Information
 
 ### Photos
@@ -83,7 +83,3 @@ Mylar underneath book to protect it from paint on pedestal.
 This work may not be shipping to Denver due to an acquisition. If this is the case, outgoing shipping will be covered by the buyer. 
 
 ---
-
-## Condition Reports
-
-[New Museum - Outgoing - May 2019](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH12%20MIAO%20CONDITION%20REPORTS%20NEW%20MUSEUM%20OUTGOING%20MAY%202019.zip)
