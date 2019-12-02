@@ -6,6 +6,7 @@
 - [Venue rider](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/Venue-Rider)
 - Shipping checklist
 - Startup Procedures
+- [Rhizome logo](https://drive.google.com/drive/folders/0B4X0mNlJgX5FazdFc3FkVDBrWTg?usp=sharing)
 
 
 ### Artworks and Specs
