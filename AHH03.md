@@ -81,7 +81,7 @@ Peripheral cables can be packed in provided soft cases and placed in a provided 
 
 This diagram shows how the cables run from the outside of the cart to the inside through the seam between the side panel and cockpit panel:
 
-![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/overhead.jpg?raw=true)
+![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/overhead-revised-jan-2020.jpg?raw=true?raw=true)
 
 Side view:
 ![](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/blob/master/AHH03%20cart%20side%20view%20schematic.jpg?raw=true)
