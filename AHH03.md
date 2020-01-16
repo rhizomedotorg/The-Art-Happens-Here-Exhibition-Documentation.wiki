@@ -76,6 +76,8 @@ Peripheral cables can be packed in provided soft cases and placed in a provided 
 
 - Connect NUC power along the same path to plug into plug strip. 
 
+– Connect NUC to LinkSys using ethernet cable
+
 
 ### Diagram
 
