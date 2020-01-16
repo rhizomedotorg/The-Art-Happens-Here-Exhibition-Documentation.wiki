@@ -130,3 +130,13 @@ If another set is mentioned here, change the setting:
 5. press `SHIFT`+`SEL` to leave menu mode.
 
 Voilà, ready to print!
+
+#### OTHER TROUBLESHOOTING
+
+If the printer is not printing, try printing the nald.txt file on the desktop – open it up, hit ctrl p, and choose pages: 1-1. 
+
+If the printer is working, it may be that the cron job is not running, try running the following command from Terminal: 
+
+bash /home/rhizome/Desktop/NALD/print.sh
+
+If this works, the problem is with the cron job - 
