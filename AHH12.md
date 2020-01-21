@@ -1,5 +1,13 @@
 # Miao Ying, *Blind Spot*, 2007
 
+(Through January 2020)
+
+# Miao Ying, *Blind Spot Documentation*, 2007/2019
+
+(post-January 2020)
+
+The below information needs updating as of January 2020. 
+
 - [Curatorial Information](#curatorial-information)
     - [Photos](#photos)
     - [Wall Text](#wall-text)
