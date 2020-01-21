@@ -53,8 +53,7 @@ n/a
 
 ## Technical Setup
 
-Pedestal requires power at floor level. 
-Best in a dark space.
+Display on white shelf to match [AHH04](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH04).
 
 ### Diagram
 
@@ -62,8 +61,7 @@ Best in a dark space.
 
 Included with the shipment are:
 – the sculpture
-– pedestral & vitrine with integrated lighting, requiring power
-– preparators pins to secure the sculpture in place on the velvet surface. 
+– shelf may be included if space permits 
 
 ### Software
 
