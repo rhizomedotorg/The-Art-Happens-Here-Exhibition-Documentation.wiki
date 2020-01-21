@@ -23,7 +23,7 @@
 | [AHH09](AHH09) | Alexei Shulgin                                   | *386 DX*                                                                            | ca. 1998       |
 | [AHH10](AHH10) | Alex Galloway, Mark Tribe, and Martin Wattenberg | *StarryNight*                                                                       | 1999           |
 | [AHH11](AHH11) | YoHa (Graham Harwood and Matsuko Yokokoji)       | *Lungs*                                                                             | 2005           |
-| [AHH12](AHH12) | Miao Ying                                        | *Blind Spot*                                                                        | 2007           |
+| [AHH12](AHH12) | Miao Ying                                        | *Blind Spot Documentation*                                                                        | 2007           |
 | [AHH13](AHH13) | Aleksandra Domanović                             | *Grobari*                                                                           | 2009           |
 | [AHH14](AHH14) | Wolfgang Staehle                                 | Untitled                                                                            | 2001           |
 | [AHH16](AHH16) | Olia Lialina                                     | *Give Me Time / This Page is No More*                                               | 2015—ongoing   |
