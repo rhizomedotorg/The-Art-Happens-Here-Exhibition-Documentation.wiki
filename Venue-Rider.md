@@ -9,6 +9,7 @@ Vinyl to be produced at venue's expense from digital file supplied by Rhizome / 
 - Approx 23" HDMI flat screen, power cable, HDMI cable. Must have built-in audio
 - 2x VESA screws
 - Plug strip with 8 outlets
+– (NEW) short ethernet cable 2 ft or so
 
 
 [AHH03 Melanie Hoff Garlic Trust](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH03)
