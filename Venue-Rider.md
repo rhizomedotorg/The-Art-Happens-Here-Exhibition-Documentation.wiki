@@ -69,7 +69,7 @@ All elements provided
 
 [AHH14 Wolfgang Staehle Untitled](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH14)
 
-- One HD 16:9 projector or two small 4:3 projectors, ceilng mount
+- One HD 16:9 projector, ceilng mount
 - Dark room, painted black, each image min. 8' wide across
 
 [AHH16	Olia Lialina	Give Me Time / This Page is No More](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH16)
