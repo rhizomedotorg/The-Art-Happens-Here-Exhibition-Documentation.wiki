@@ -60,7 +60,7 @@ USB AC Plug
 
 - 2x Pepper's Ghost box 1 containing 12"x21"x1/8" glass
 
-- 2x HDMI-VGA adaptor
+- 2x HDMI-VGA adaptor (require power)
 - 2x VGA cables
 - 2x adaptor power cables
 - 1x adaptor power plug
@@ -86,3 +86,5 @@ N/A
 ### Maintenance Procedures
 
 ### Possible Issues
+
+The HDMI-VGA adaptors need to be powered
