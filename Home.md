@@ -10,6 +10,7 @@
 - Startup Procedures
 - [Rhizome logo](https://drive.google.com/drive/folders/0B4X0mNlJgX5FazdFc3FkVDBrWTg?usp=sharing)
 - Power/cord control
+– [De-install instructions](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/Shipping-Instructions)
 
 ### Artworks and Specs
 
