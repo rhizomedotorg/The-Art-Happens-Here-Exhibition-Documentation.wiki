@@ -21,6 +21,7 @@ renowned digital preservation team, the exhibition underlines the importance of 
 aspects of network culture that might otherwise recede from view. In doing so, “The Art
 Happens Here” suggests that by engaging poetically with net art’s past, we can better reckon
 with the challenges and contradictions of a rapidly changing network culture.
+
 This exhibition is curated by Michael Connor, Artistic Director, Rhizome, with Aria Dean, Assistant Curator, Rhizome.
 
 Digital preservation by Dragan Espenschied, Preservation Director, Rhizome, with Lyndsey Jane Moulds, Software
