@@ -3,6 +3,8 @@
 ### General Info
 
 - [Press materials](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH-Press-Materials)
+- [Intro Didactics](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/Intro-Didactics)
+- [Condition Reports]
 - [Venue rider](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/Venue-Rider)
 - Shipping checklist
 - Startup Procedures
