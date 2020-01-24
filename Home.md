@@ -7,7 +7,7 @@
 - Shipping checklist
 - Startup Procedures
 - [Rhizome logo](https://drive.google.com/drive/folders/0B4X0mNlJgX5FazdFc3FkVDBrWTg?usp=sharing)
-
+- Power/cord control
 
 ### Artworks and Specs
 
