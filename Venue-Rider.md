@@ -57,11 +57,6 @@ All elements provided
 - speaker cable
 - wooden desk chair, school style
 
-
-[AHH12 Miao Ying Blind Spot](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH12)
-
-- All elements provided
-
 [AHH13 Aleksandra Domanović Grobari](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH13)
 
 - Right-angle stacking guide - [see video](https://vimeo.com/47592257)
