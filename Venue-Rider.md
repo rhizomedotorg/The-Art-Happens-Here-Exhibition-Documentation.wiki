@@ -19,12 +19,12 @@ Vinyl to be produced at venue's expense from digital file supplied by Rhizome / 
 
 [AHH04 Morehshin Allahyari THe Distributed Monument, Material Speculation: ISIS/Download Series (King Uthal)	](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH04)
 
-- All elements provided
+- may require pedestal
 
 
 [AHH06 Morehshin Allahyari Marten](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH06)
 
-- All elements provided
+- may require small shelf
 
 
 [AHH07 Kac Reabracadabra](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH07)
@@ -39,6 +39,7 @@ All elements provided
 
 [AHH09 Alexei Shulgin 386 DX](https://github.com/rhizomedotorg/The-Art-Happens-Here-Exhibition-Documentation/wiki/AHH09)
 
+CURRENTLY UNDERGOING REPAIR
 - Wooden shipping pallet, 40x48"
 - Cup for money
 - 1000W 220V AC transformer
